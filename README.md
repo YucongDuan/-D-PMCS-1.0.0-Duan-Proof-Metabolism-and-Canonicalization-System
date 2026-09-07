@@ -45,3 +45,23 @@ python -m dpmcs dashboard build/packet.bpdp.json --out build/packet.html
 ## Audit boundary
 
 The bundled public inventory is a repository-root and README-level observation dated 2026-08-10. Many public roots expose a monolithic ZIP together with README and LICENSE. The ZIP contents were not inspected in this web audit. This is recorded as review friction, not as a judgment about the internal mathematical work.
+
+
+<!-- DIKWP-SOURCE-VISIBILITY-START -->
+## Browse source / 浏览源码
+
+[Source index / 源码入口](SOURCE_INDEX.md) expands the retained archive distribution into browsable files, with archive hashes and per-project provenance. Runtime tests: **NOT_RUN**.
+
+原始压缩包 保留；新增可浏览源码、哈希与来源记录。运行与测试尚未执行，详情见源码入口。
+<!-- DIKWP-SOURCE-VISIBILITY-END -->
+
+
+## Related research navigation / 相关研究导航
+
+Research navigation, not verified software dependencies. / 研究导航，不代表已验证的软件依赖关系。
+
+- [Complete-Information-Theoretic-Mathematics-Problem-to-Certificate-Compiler](https://github.com/YucongDuan/Complete-Information-Theoretic-Mathematics-Problem-to-Certificate-Compiler)
+- [Mathematical-Understanding-Genesis-Proof-Metabolism-and-Teachable-Regeneration-System-v1.0.0](https://github.com/YucongDuan/Mathematical-Understanding-Genesis-Proof-Metabolism-and-Teachable-Regeneration-System-v1.0.0)
+- [Proof-Metabolism-Canonization-OS-PMCOS-](https://github.com/YucongDuan/Proof-Metabolism-Canonization-OS-PMCOS-)
+- [DIKWP-MATH86-NATIVE81-ZERO-PRELOAD-ATLAS-v3.0.0](https://github.com/YucongDuan/DIKWP-MATH86-NATIVE81-ZERO-PRELOAD-ATLAS-v3.0.0)
+- [Duan-Proof-Metabolism-Canonicalization-System-DPMCS-](https://github.com/YucongDuan/Duan-Proof-Metabolism-Canonicalization-System-DPMCS-)

@@ -1,0 +1,29 @@
+[
+  {
+    "bridge_id": "BR-DOMAIN",
+    "source_layer": "native/internal",
+    "target_layer": "external mathematical domain",
+    "obligation": "Instantiate the horizon law for every horizon in a scope-preserving classical number-theory bridge and pass independent reconstruction.",
+    "current_state": "OPEN",
+    "evidence_required": [
+      "scope-preserving translation",
+      "independent reconstruction",
+      "domain expert review"
+    ],
+    "owner": "unassigned"
+  },
+  {
+    "bridge_id": "BR-CANON",
+    "source_layer": "published artifact",
+    "target_layer": "community canonical knowledge",
+    "obligation": "Produce a stable exposition, teaching path, dependency map, and successor use cases accepted by an independent community.",
+    "current_state": "OPEN",
+    "evidence_required": [
+      "talk reconstruction",
+      "independent review",
+      "reuse in new work",
+      "textbook-ready account"
+    ],
+    "owner": "unassigned"
+  }
+]

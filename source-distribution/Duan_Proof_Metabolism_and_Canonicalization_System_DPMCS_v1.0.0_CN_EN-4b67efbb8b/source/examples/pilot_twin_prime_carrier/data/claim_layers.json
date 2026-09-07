@@ -1,0 +1,8 @@
+{
+  "layers": [
+    {"id": "L1", "name": "finite obstruction theorem", "state": "declared"},
+    {"id": "L2", "name": "self-certification lemma", "state": "declared"},
+    {"id": "L3", "name": "internal horizon law", "state": "declared"},
+    {"id": "L4", "name": "classical external certification", "state": "OPEN"}
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "schema": "dikwp-additive-source-preparation/v1",
+  "repository": "YucongDuan/-D-PMCS-1.0.0-Duan-Proof-Metabolism-and-Canonicalization-System",
+  "bulk_index": 3,
+  "baseline_commit": "0fa768eaf5aaef1afd2a199b1fe4f405fded4193",
+  "baseline_tree_url": "https://github.com/YucongDuan/-D-PMCS-1.0.0-Duan-Proof-Metabolism-and-Canonicalization-System/tree/0fa768eaf5aaef1afd2a199b1fe4f405fded4193",
+  "prepared_at": "2026-09-07T05:12:45.904550+00:00",
+  "status": "PREPARED_SOURCE_UNTESTED",
+  "archive_records": [
+    {
+      "original_archive_path": "Duan_Proof_Metabolism_and_Canonicalization_System_DPMCS_v1.0.0_CN_EN.zip",
+      "source_url": "https://raw.githubusercontent.com/YucongDuan/-D-PMCS-1.0.0-Duan-Proof-Metabolism-and-Canonicalization-System/0fa768eaf5aaef1afd2a199b1fe4f405fded4193/Duan_Proof_Metabolism_and_Canonicalization_System_DPMCS_v1.0.0_CN_EN.zip",
+      "sha256": "b4d31b5a74c721abbc5cb5a1915a094ca69b42bd1798ff0c582db90f56b4a889",
+      "archive_bytes": 59409,
+      "depth": 0,
+      "parent_archive": null,
+      "source_directory": "source-distribution/Duan_Proof_Metabolism_and_Canonicalization_System_DPMCS_v1.0.0_CN_EN-4b67efbb8b/source",
+      "status": "PREPARED_UNTESTED",
+      "file_count": 44,
+      "expanded_bytes": 137431,
+      "wrapper_directory_removed": "DPMCS_v1.0.0",
+      "project_marker_directories": [
+        ".",
+        "examples/pilot_twin_prime_carrier"
+      ],
+      "source_files": [
+        "source-distribution/Duan_Proof_Metabolism_and_Canonicalization_System_DPMCS_v1.0.0_CN_EN-4b67efbb8b/source/demo_output/twin-prime-tbcohc-pilot.html",
+        "source-distribution/Duan_Proof_Metabolism_and_Canonicalization_System_DPMCS_v1.0.0_CN_EN-4b67efbb8b/source/demo_output/index.html",
+        "source-distribution/Duan_Proof_Metabolism_and_Canonicalization_System_DPMCS_v1.0.0_CN_EN-4b67efbb8b/source/src/dpmcs/__init__.py",
+        "source-distribution/Duan_Proof_Metabolism_and_Canonicalization_System_DPMCS_v1.0.0_CN_EN-4b67efbb8b/source/src/dpmcs/__main__.py",
+        "source-distribution/Duan_Proof_Metabolism_and_Canonicalization_System_DPMCS_v1.0.0_CN_EN-4b67efbb8b/source/src/dpmcs/model.py",
+        "source-distribution/Duan_Proof_Metabolism_and_Canonicalization_System_DPMCS_v1.0.0_CN_EN-4b67efbb8b/source/src/dpmcs/renderer.py",
+        "source-distribution/Duan_Proof_Metabolism_and_Canonicalization_System_DPMCS_v1.0.0_CN_EN-4b67efbb8b/source/src/dpmcs/cli.py",
+        "source-distribution/Duan_Proof_Metabolism_and_Canonicalization_System_DPMCS_v1.0.0_CN_EN-4b67efbb8b/source/src/dpmcs/scanner.py",
+        "source-distribution/Duan_Proof_Metabolism_and_Canonicalization_System_DPMCS_v1.0.0_CN_EN-4b67efbb8b/source/src/dpmcs/verifier.py",
+        "source-distribution/Duan_Proof_Metabolism_and_Canonicalization_System_DPMCS_v1.0.0_CN_EN-4b67efbb8b/source/src/dpmcs/analyzer.py",
+        "source-distribution/Duan_Proof_Metabolism_and_Canonicalization_System_DPMCS_v1.0.0_CN_EN-4b67efbb8b/source/tests/test_dpmcs.py",
+        "source-distribution/Duan_Proof_Metabolism_and_Canonicalization_System_DPMCS_v1.0.0_CN_EN-4b67efbb8b/source/examples/pilot_twin_prime_carrier/src/replay.py",
+        "source-distribution/Duan_Proof_Metabolism_and_Canonicalization_System_DPMCS_v1.0.0_CN_EN-4b67efbb8b/source/run_demo.py"
+      ],
+      "build_markers": [
+        "source-distribution/Duan_Proof_Metabolism_and_Canonicalization_System_DPMCS_v1.0.0_CN_EN-4b67efbb8b/source/pyproject.toml"
+      ],
+      "test_markers": [
+        "source-distribution/Duan_Proof_Metabolism_and_Canonicalization_System_DPMCS_v1.0.0_CN_EN-4b67efbb8b/source/tests/test_dpmcs.py"
+      ],
+      "license_paths": [
+        "source-distribution/Duan_Proof_Metabolism_and_Canonicalization_System_DPMCS_v1.0.0_CN_EN-4b67efbb8b/source/LICENSE"
+      ],
+      "quarantined_workflows": [],
+      "secret_findings": []
+    }
+  ],
+  "blockers": [],
+  "test_status": "NOT_RUN",
+  "code_executed": false,
+  "preparation_tool": {
+    "pipeline_version": "1.3",
+    "pipeline_sha256": "34228db5c1096b75917f28a38597db58391c25eb7b12474a4eb01ca725b2e5a2",
+    "archive_safety_tool_sha256": "0823c9f48d4cbef435bc4ebae237160f0df729daa19fd894d66a70f311fc4737",
+    "normalizer_sha256": "e89ea55d49a044f3117e5f5b6b21c1032a9768f115f339bda907d76c943e20a4",
+    "related_repository_input_sha256": "27f19ab577696990a311162cca5e43bbbd2cb8e4f13ee5525240e1d3cd9211f4",
+    "recovery_7z_metadata_sha256": "33214a12abe7090df5bfeffe95c099034e4db9bbeddba8cd2b6dc9a60aed1a45",
+    "recovery_7z_converter_sha256": "a03c23186745442458b5755e3afc7d9795aef8c7c3aa03c14003ec3407e63b9d",
+    "limits": {
+      "max_entries": 20000,
+      "max_file_bytes": 103809024,
+      "max_total_bytes": 536870912,
+      "max_archive_bytes": 104857600,
+      "max_ratio": 200.0,
+      "max_path_depth": 64,
+      "max_path_bytes": 1024
+    },
+    "max_repository_expanded_bytes": 1073741824,
+    "max_nested_depth": 4,
+    "max_archives_per_repository": 64
+  },
+  "remote_write_performed": false,
+  "related_repositories": [
+    {
+      "name": "Complete-Information-Theoretic-Mathematics-Problem-to-Certificate-Compiler",
+      "url": "https://github.com/YucongDuan/Complete-Information-Theoretic-Mathematics-Problem-to-Certificate-Compiler"
+    },
+    {
+      "name": "Mathematical-Understanding-Genesis-Proof-Metabolism-and-Teachable-Regeneration-System-v1.0.0",
+      "url": "https://github.com/YucongDuan/Mathematical-Understanding-Genesis-Proof-Metabolism-and-Teachable-Regeneration-System-v1.0.0"
+    },
+    {
+      "name": "Proof-Metabolism-Canonization-OS-PMCOS-",
+      "url": "https://github.com/YucongDuan/Proof-Metabolism-Canonization-OS-PMCOS-"
+    },
+    {
+      "name": "DIKWP-MATH86-NATIVE81-ZERO-PRELOAD-ATLAS-v3.0.0",
+      "url": "https://github.com/YucongDuan/DIKWP-MATH86-NATIVE81-ZERO-PRELOAD-ATLAS-v3.0.0"
+    },
+    {
+      "name": "Duan-Proof-Metabolism-Canonicalization-System-DPMCS-",
+      "url": "https://github.com/YucongDuan/Duan-Proof-Metabolism-Canonicalization-System-DPMCS-"
+    }
+  ],
+  "totals": {
+    "expanded_bytes": 137431,
+    "archives": 1,
+    "files": 44,
+    "source_files": 13,
+    "workflow_files": 0
+  },
+  "evidence_boundary": "Additive source visibility only; original code bytes preserved; no execution, license reassignment, certification, or remote write."
+}

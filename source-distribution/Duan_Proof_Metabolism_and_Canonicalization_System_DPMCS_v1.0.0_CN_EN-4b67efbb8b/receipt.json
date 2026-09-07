@@ -1,0 +1,562 @@
+{
+  "schema": "safe-source-preparation/v1",
+  "status": "STRUCTURALLY_PREPARED_UNTESTED",
+  "prepared_at_utc": "2026-09-07T05:12:46.060864+00:00",
+  "source": {
+    "archive_path": "Duan_Proof_Metabolism_and_Canonicalization_System_DPMCS_v1.0.0_CN_EN.zip",
+    "archive_bytes": 59409,
+    "sha256": "b4d31b5a74c721abbc5cb5a1915a094ca69b42bd1798ff0c582db90f56b4a889",
+    "source_url": "https://raw.githubusercontent.com/YucongDuan/-D-PMCS-1.0.0-Duan-Proof-Metabolism-and-Canonicalization-System/0fa768eaf5aaef1afd2a199b1fe4f405fded4193/Duan_Proof_Metabolism_and_Canonicalization_System_DPMCS_v1.0.0_CN_EN.zip",
+    "original_unchanged": true
+  },
+  "destination": "source-distribution/Duan_Proof_Metabolism_and_Canonicalization_System_DPMCS_v1.0.0_CN_EN-4b67efbb8b",
+  "unwrapped_directory": "DPMCS_v1.0.0",
+  "project_marker_directories": [
+    ".",
+    "examples/pilot_twin_prime_carrier"
+  ],
+  "limits": {
+    "max_entries": 20000,
+    "max_file_bytes": 103809024,
+    "max_total_bytes": 536870912,
+    "max_archive_bytes": 104857600,
+    "max_ratio": 200.0,
+    "max_path_depth": 64,
+    "max_path_bytes": 1024
+  },
+  "workflows": {
+    "included_in_source": false,
+    "authority": "",
+    "executed": false,
+    "default": "quarantine"
+  },
+  "warnings": [
+    "Multiple project-marker directories detected; select/interpret projects manually, never by filename recency."
+  ],
+  "files": [
+    {
+      "archive_path": "DPMCS_v1.0.0/",
+      "output_path": "source",
+      "kind": "directory",
+      "bytes": 0,
+      "sha256": null,
+      "original_mode": "0o42755",
+      "quarantined": false
+    },
+    {
+      "archive_path": "DPMCS_v1.0.0/DELIVERY_MANIFEST_CN_EN.md",
+      "output_path": "source/DELIVERY_MANIFEST_CN_EN.md",
+      "kind": "file",
+      "bytes": 2987,
+      "sha256": "cc1800507358184167b2bbcde3fc793fbe6147c89582ab45c831c9c48fa615ec",
+      "original_mode": "0o100644",
+      "quarantined": false
+    },
+    {
+      "archive_path": "DPMCS_v1.0.0/schemas/",
+      "output_path": "source/schemas",
+      "kind": "directory",
+      "bytes": 0,
+      "sha256": null,
+      "original_mode": "0o42755",
+      "quarantined": false
+    },
+    {
+      "archive_path": "DPMCS_v1.0.0/schemas/public_inventory.schema.json",
+      "output_path": "source/schemas/public_inventory.schema.json",
+      "kind": "file",
+      "bytes": 397,
+      "sha256": "50743db8d500a264a7975b333b45fca77726d228182e9b984b1ac9a872c24abf",
+      "original_mode": "0o100644",
+      "quarantined": false
+    },
+    {
+      "archive_path": "DPMCS_v1.0.0/schemas/bpdp.schema.json",
+      "output_path": "source/schemas/bpdp.schema.json",
+      "kind": "file",
+      "bytes": 1414,
+      "sha256": "af7a2713a7fd8f46696282c8cd47fc16e16e665078c2aecb69fca09ff07c5cc9",
+      "original_mode": "0o100644",
+      "quarantined": false
+    },
+    {
+      "archive_path": "DPMCS_v1.0.0/pyproject.toml",
+      "output_path": "source/pyproject.toml",
+      "kind": "file",
+      "bytes": 447,
+      "sha256": "8af3adc20592280e24a5918dcddf07091461779e8d7e4115328e361ba88c037b",
+      "original_mode": "0o100644",
+      "quarantined": false
+    },
+    {
+      "archive_path": "DPMCS_v1.0.0/SOURCE_INTEGRITY.sha256",
+      "output_path": "source/SOURCE_INTEGRITY.sha256",
+      "kind": "file",
+      "bytes": 3031,
+      "sha256": "7bb186af02076ccdfb1167f58aa7469c4a684c7b845500b991674b9b511f6a7d",
+      "original_mode": "0o100644",
+      "quarantined": false
+    },
+    {
+      "archive_path": "DPMCS_v1.0.0/README_CN.md",
+      "output_path": "source/README_CN.md",
+      "kind": "file",
+      "bytes": 2886,
+      "sha256": "a2768b6bbe4bf2f0ffa13d34203744a60dac7e9a61e993cd8061871753f5f72c",
+      "original_mode": "0o100644",
+      "quarantined": false
+    },
+    {
+      "archive_path": "DPMCS_v1.0.0/LICENSE",
+      "output_path": "source/LICENSE",
+      "kind": "file",
+      "bytes": 1076,
+      "sha256": "46d75358bf36d4f5a9c0b694b9b1d3426c39044a8eec0558ed7a449f86682714",
+      "original_mode": "0o100644",
+      "quarantined": false
+    },
+    {
+      "archive_path": "DPMCS_v1.0.0/demo_output/",
+      "output_path": "source/demo_output",
+      "kind": "directory",
+      "bytes": 0,
+      "sha256": null,
+      "original_mode": "0o42755",
+      "quarantined": false
+    },
+    {
+      "archive_path": "DPMCS_v1.0.0/demo_output/twin-prime-tbcohc-pilot.bpdp.json",
+      "output_path": "source/demo_output/twin-prime-tbcohc-pilot.bpdp.json",
+      "kind": "file",
+      "bytes": 12139,
+      "sha256": "852a5055e11876030d101e5eb927a03b4579c554e9b9c76c863533d3586152ca",
+      "original_mode": "0o100644",
+      "quarantined": false
+    },
+    {
+      "archive_path": "DPMCS_v1.0.0/demo_output/twin-prime-tbcohc-pilot.html",
+      "output_path": "source/demo_output/twin-prime-tbcohc-pilot.html",
+      "kind": "file",
+      "bytes": 8454,
+      "sha256": "500ecd477adab7e6e9800c03c7f6453d71d71d7e76572e3d01cbb5052ec58476",
+      "original_mode": "0o100644",
+      "quarantined": false
+    },
+    {
+      "archive_path": "DPMCS_v1.0.0/demo_output/INTEGRITY.sha256",
+      "output_path": "source/demo_output/INTEGRITY.sha256",
+      "kind": "file",
+      "bytes": 883,
+      "sha256": "c7bada39aae7bc1e3f5e13557315e2dc35ccf15dce10fb3e8b328a98569c7288",
+      "original_mode": "0o100644",
+      "quarantined": false
+    },
+    {
+      "archive_path": "DPMCS_v1.0.0/demo_output/CANONICALIZATION_PLAN.md",
+      "output_path": "source/demo_output/CANONICALIZATION_PLAN.md",
+      "kind": "file",
+      "bytes": 748,
+      "sha256": "cc520e6b8a208d46bef6408df724cdfcd1bc2f7e25bd95b36022b732ffa3ba7a",
+      "original_mode": "0o100644",
+      "quarantined": false
+    },
+    {
+      "archive_path": "DPMCS_v1.0.0/demo_output/index.html",
+      "output_path": "source/demo_output/index.html",
+      "kind": "file",
+      "bytes": 7486,
+      "sha256": "c7dd40fcdb44c57e18eb4755628b0111c665b23563ea79de6c15952159a43bfb",
+      "original_mode": "0o100644",
+      "quarantined": false
+    },
+    {
+      "archive_path": "DPMCS_v1.0.0/demo_output/friction_map.json",
+      "output_path": "source/demo_output/friction_map.json",
+      "kind": "file",
+      "bytes": 2141,
+      "sha256": "d370d2585c6f8ad2e7db5eb4b2bb4de0c23e9f42c00a0acd8195053593ee9ad3",
+      "original_mode": "0o100644",
+      "quarantined": false
+    },
+    {
+      "archive_path": "DPMCS_v1.0.0/demo_output/RECONSTRUCTION_CONTRACT.md",
+      "output_path": "source/demo_output/RECONSTRUCTION_CONTRACT.md",
+      "kind": "file",
+      "bytes": 817,
+      "sha256": "1fd50fa0a8d51a21380e97c1c026d86a73803efe5c82c6a4d1d28b41b9aac648",
+      "original_mode": "0o100644",
+      "quarantined": false
+    },
+    {
+      "archive_path": "DPMCS_v1.0.0/demo_output/verification.json",
+      "output_path": "source/demo_output/verification.json",
+      "kind": "file",
+      "bytes": 35,
+      "sha256": "5b203d4c20bd4c7518e45921200444d5ae367eb797706188b4d4220860958be2",
+      "original_mode": "0o100644",
+      "quarantined": false
+    },
+    {
+      "archive_path": "DPMCS_v1.0.0/demo_output/public_inventory.csv",
+      "output_path": "source/demo_output/public_inventory.csv",
+      "kind": "file",
+      "bytes": 4946,
+      "sha256": "9b20fc059ef77d5206cf09d3e0a4e5fa1d215b1bb307f674522e1cef66603d14",
+      "original_mode": "0o100644",
+      "quarantined": false
+    },
+    {
+      "archive_path": "DPMCS_v1.0.0/demo_output/public_inventory.json",
+      "output_path": "source/demo_output/public_inventory.json",
+      "kind": "file",
+      "bytes": 15586,
+      "sha256": "292759e56d0463280e75da899a54955e9c40db4dccd1209fefc46ee8a7ef586b",
+      "original_mode": "0o100644",
+      "quarantined": false
+    },
+    {
+      "archive_path": "DPMCS_v1.0.0/demo_output/open_bridges.json",
+      "output_path": "source/demo_output/open_bridges.json",
+      "kind": "file",
+      "bytes": 962,
+      "sha256": "16ac7e2a485720794554b78c461ebcf5ccd16638ecb2db1590b4de8d769186d4",
+      "original_mode": "0o100644",
+      "quarantined": false
+    },
+    {
+      "archive_path": "DPMCS_v1.0.0/src/",
+      "output_path": "source/src",
+      "kind": "directory",
+      "bytes": 0,
+      "sha256": null,
+      "original_mode": "0o42755",
+      "quarantined": false
+    },
+    {
+      "archive_path": "DPMCS_v1.0.0/src/dpmcs/",
+      "output_path": "source/src/dpmcs",
+      "kind": "directory",
+      "bytes": 0,
+      "sha256": null,
+      "original_mode": "0o42755",
+      "quarantined": false
+    },
+    {
+      "archive_path": "DPMCS_v1.0.0/src/dpmcs/__init__.py",
+      "output_path": "source/src/dpmcs/__init__.py",
+      "kind": "file",
+      "bytes": 84,
+      "sha256": "bffc5a7062d3fc9485682b49a87a41776a243e2932dfbb3ad5f46384aacca0e2",
+      "original_mode": "0o100644",
+      "quarantined": false
+    },
+    {
+      "archive_path": "DPMCS_v1.0.0/src/dpmcs/__main__.py",
+      "output_path": "source/src/dpmcs/__main__.py",
+      "kind": "file",
+      "bytes": 48,
+      "sha256": "935a1c1166b0c1ea35a82256345000bf2c73ded718d77773bc27a71ecce28f7d",
+      "original_mode": "0o100644",
+      "quarantined": false
+    },
+    {
+      "archive_path": "DPMCS_v1.0.0/src/dpmcs/model.py",
+      "output_path": "source/src/dpmcs/model.py",
+      "kind": "file",
+      "bytes": 2609,
+      "sha256": "4aca2b0bce2268333bcd6099dda523aa9382a5254727a82a05f9425aa3dd81d5",
+      "original_mode": "0o100644",
+      "quarantined": false
+    },
+    {
+      "archive_path": "DPMCS_v1.0.0/src/dpmcs/renderer.py",
+      "output_path": "source/src/dpmcs/renderer.py",
+      "kind": "file",
+      "bytes": 8728,
+      "sha256": "73db4df624096e5c1e302d48318eab5e9e2444f52a7c81071d52aba3ef3f17ed",
+      "original_mode": "0o100644",
+      "quarantined": false
+    },
+    {
+      "archive_path": "DPMCS_v1.0.0/src/dpmcs/cli.py",
+      "output_path": "source/src/dpmcs/cli.py",
+      "kind": "file",
+      "bytes": 3242,
+      "sha256": "38d090cfa6615f550a8455479890e418952266fea478b28ceae3090423d092d6",
+      "original_mode": "0o100644",
+      "quarantined": false
+    },
+    {
+      "archive_path": "DPMCS_v1.0.0/src/dpmcs/scanner.py",
+      "output_path": "source/src/dpmcs/scanner.py",
+      "kind": "file",
+      "bytes": 5960,
+      "sha256": "b8910e2c01ffb41871761cf0ad2571f039fbaaee7cfb1afc77204ab3f20cb66f",
+      "original_mode": "0o100644",
+      "quarantined": false
+    },
+    {
+      "archive_path": "DPMCS_v1.0.0/src/dpmcs/verifier.py",
+      "output_path": "source/src/dpmcs/verifier.py",
+      "kind": "file",
+      "bytes": 2117,
+      "sha256": "638174f83ffc34f392bff548485b4bb5c77a580b75cedae6c6eee73e520e4a4a",
+      "original_mode": "0o100644",
+      "quarantined": false
+    },
+    {
+      "archive_path": "DPMCS_v1.0.0/src/dpmcs/analyzer.py",
+      "output_path": "source/src/dpmcs/analyzer.py",
+      "kind": "file",
+      "bytes": 13223,
+      "sha256": "866773048ff7db45a7d107895319d116256c566e1d7cfbfaf6bdc78ac5a9d591",
+      "original_mode": "0o100644",
+      "quarantined": false
+    },
+    {
+      "archive_path": "DPMCS_v1.0.0/tests/",
+      "output_path": "source/tests",
+      "kind": "directory",
+      "bytes": 0,
+      "sha256": null,
+      "original_mode": "0o42755",
+      "quarantined": false
+    },
+    {
+      "archive_path": "DPMCS_v1.0.0/tests/test_dpmcs.py",
+      "output_path": "source/tests/test_dpmcs.py",
+      "kind": "file",
+      "bytes": 2952,
+      "sha256": "5962f07e82423168d32579f0785ae5e26f0f13950d5825989f94d1c0dae136c8",
+      "original_mode": "0o100644",
+      "quarantined": false
+    },
+    {
+      "archive_path": "DPMCS_v1.0.0/examples/",
+      "output_path": "source/examples",
+      "kind": "directory",
+      "bytes": 0,
+      "sha256": null,
+      "original_mode": "0o42755",
+      "quarantined": false
+    },
+    {
+      "archive_path": "DPMCS_v1.0.0/examples/duan_public_inventory.json",
+      "output_path": "source/examples/duan_public_inventory.json",
+      "kind": "file",
+      "bytes": 15138,
+      "sha256": "e5c88af98c7e2d876ffb668c7cb54e48af838ae66fcd24a7db6b84cdc3be2db5",
+      "original_mode": "0o100644",
+      "quarantined": false
+    },
+    {
+      "archive_path": "DPMCS_v1.0.0/examples/pilot_twin_prime_carrier/",
+      "output_path": "source/examples/pilot_twin_prime_carrier",
+      "kind": "directory",
+      "bytes": 0,
+      "sha256": null,
+      "original_mode": "0o42755",
+      "quarantined": false
+    },
+    {
+      "archive_path": "DPMCS_v1.0.0/examples/pilot_twin_prime_carrier/figures/",
+      "output_path": "source/examples/pilot_twin_prime_carrier/figures",
+      "kind": "directory",
+      "bytes": 0,
+      "sha256": null,
+      "original_mode": "0o42755",
+      "quarantined": false
+    },
+    {
+      "archive_path": "DPMCS_v1.0.0/examples/pilot_twin_prime_carrier/certificates/",
+      "output_path": "source/examples/pilot_twin_prime_carrier/certificates",
+      "kind": "directory",
+      "bytes": 0,
+      "sha256": null,
+      "original_mode": "0o42755",
+      "quarantined": false
+    },
+    {
+      "archive_path": "DPMCS_v1.0.0/examples/pilot_twin_prime_carrier/certificates/finite_demo.json",
+      "output_path": "source/examples/pilot_twin_prime_carrier/certificates/finite_demo.json",
+      "kind": "file",
+      "bytes": 138,
+      "sha256": "02b70b608f0bfd3903c4d7b83c2d179002dd94be63b6f07c885df447c69062cd",
+      "original_mode": "0o100644",
+      "quarantined": false
+    },
+    {
+      "archive_path": "DPMCS_v1.0.0/examples/pilot_twin_prime_carrier/data/",
+      "output_path": "source/examples/pilot_twin_prime_carrier/data",
+      "kind": "directory",
+      "bytes": 0,
+      "sha256": null,
+      "original_mode": "0o42755",
+      "quarantined": false
+    },
+    {
+      "archive_path": "DPMCS_v1.0.0/examples/pilot_twin_prime_carrier/data/claim_layers.json",
+      "output_path": "source/examples/pilot_twin_prime_carrier/data/claim_layers.json",
+      "kind": "file",
+      "bytes": 323,
+      "sha256": "7a0f54a58fc674fd7d92aee4640946c70327a55c44a1ef25105a0090ccbed6b8",
+      "original_mode": "0o100644",
+      "quarantined": false
+    },
+    {
+      "archive_path": "DPMCS_v1.0.0/examples/pilot_twin_prime_carrier/README.md",
+      "output_path": "source/examples/pilot_twin_prime_carrier/README.md",
+      "kind": "file",
+      "bytes": 849,
+      "sha256": "3799983b960fb821d2ad8f542e90600861b6e3c84870e246fbba4530f8cdb54a",
+      "original_mode": "0o100644",
+      "quarantined": false
+    },
+    {
+      "archive_path": "DPMCS_v1.0.0/examples/pilot_twin_prime_carrier/src/",
+      "output_path": "source/examples/pilot_twin_prime_carrier/src",
+      "kind": "directory",
+      "bytes": 0,
+      "sha256": null,
+      "original_mode": "0o42755",
+      "quarantined": false
+    },
+    {
+      "archive_path": "DPMCS_v1.0.0/examples/pilot_twin_prime_carrier/src/replay.py",
+      "output_path": "source/examples/pilot_twin_prime_carrier/src/replay.py",
+      "kind": "file",
+      "bytes": 528,
+      "sha256": "c957aeada8713195ec085563b0edf774d659e3e2759d07dde90f4de386b8a9c1",
+      "original_mode": "0o100644",
+      "quarantined": false
+    },
+    {
+      "archive_path": "DPMCS_v1.0.0/examples/pilot_twin_prime_carrier/docs/",
+      "output_path": "source/examples/pilot_twin_prime_carrier/docs",
+      "kind": "directory",
+      "bytes": 0,
+      "sha256": null,
+      "original_mode": "0o42755",
+      "quarantined": false
+    },
+    {
+      "archive_path": "DPMCS_v1.0.0/examples/pilot_twin_prime_carrier/docs/TALK_20_MINUTES.md",
+      "output_path": "source/examples/pilot_twin_prime_carrier/docs/TALK_20_MINUTES.md",
+      "kind": "file",
+      "bytes": 310,
+      "sha256": "71acdf667ba5b32ab2fa3947e26a8861324b968b5e4da9b5a88b8722fdc3c658",
+      "original_mode": "0o100644",
+      "quarantined": false
+    },
+    {
+      "archive_path": "DPMCS_v1.0.0/examples/pilot_twin_prime_carrier/docs/FRICTION_MAP.md",
+      "output_path": "source/examples/pilot_twin_prime_carrier/docs/FRICTION_MAP.md",
+      "kind": "file",
+      "bytes": 236,
+      "sha256": "5e7ac9068f9e12c975b3a8d2a89e429a114fcabcb302f84e79362c5628961ae1",
+      "original_mode": "0o100644",
+      "quarantined": false
+    },
+    {
+      "archive_path": "DPMCS_v1.0.0/run_demo.py",
+      "output_path": "source/run_demo.py",
+      "kind": "file",
+      "bytes": 6355,
+      "sha256": "35a24fd955a48e7e9f4f5a7f836759e7b88043e4cc80d5cdbba733f3563832e7",
+      "original_mode": "0o100644",
+      "quarantined": false
+    },
+    {
+      "archive_path": "DPMCS_v1.0.0/docs/",
+      "output_path": "source/docs",
+      "kind": "directory",
+      "bytes": 0,
+      "sha256": null,
+      "original_mode": "0o42755",
+      "quarantined": false
+    },
+    {
+      "archive_path": "DPMCS_v1.0.0/docs/METHOD_CN.md",
+      "output_path": "source/docs/METHOD_CN.md",
+      "kind": "file",
+      "bytes": 1802,
+      "sha256": "28a785daa25044b322418b7a3c79959a979edbbe89c72a5bfeea0b31e62b683e",
+      "original_mode": "0o100644",
+      "quarantined": false
+    },
+    {
+      "archive_path": "DPMCS_v1.0.0/docs/GITHUB_MIGRATION_CN.md",
+      "output_path": "source/docs/GITHUB_MIGRATION_CN.md",
+      "kind": "file",
+      "bytes": 777,
+      "sha256": "f3268ee13b8e4f25ab82ee9e3fb1e101ea9732326b99e90dc4bfc1886c297961",
+      "original_mode": "0o100644",
+      "quarantined": false
+    },
+    {
+      "archive_path": "DPMCS_v1.0.0/docs/METHOD_EN.md",
+      "output_path": "source/docs/METHOD_EN.md",
+      "kind": "file",
+      "bytes": 847,
+      "sha256": "cfa4e41802426ade67d8b6bd284fa74bc65956886300a245fa6273c6bd1d3e0b",
+      "original_mode": "0o100644",
+      "quarantined": false
+    },
+    {
+      "archive_path": "DPMCS_v1.0.0/docs/CANONICALIZATION_PROTOCOL_EN.md",
+      "output_path": "source/docs/CANONICALIZATION_PROTOCOL_EN.md",
+      "kind": "file",
+      "bytes": 494,
+      "sha256": "908431f28e8395dc2b1ee585b3d11740487d1acfb2b470225eca04eeac35d22f",
+      "original_mode": "0o100644",
+      "quarantined": false
+    },
+    {
+      "archive_path": "DPMCS_v1.0.0/docs/GITHUB_MIGRATION_EN.md",
+      "output_path": "source/docs/GITHUB_MIGRATION_EN.md",
+      "kind": "file",
+      "bytes": 388,
+      "sha256": "30c7c9fad4b968aae6ed449d195c0b86fb558ddd47aa127f075363bb7792afe6",
+      "original_mode": "0o100644",
+      "quarantined": false
+    },
+    {
+      "archive_path": "DPMCS_v1.0.0/docs/REVIEW_PROTOCOL_CN.md",
+      "output_path": "source/docs/REVIEW_PROTOCOL_CN.md",
+      "kind": "file",
+      "bytes": 546,
+      "sha256": "e0deccf6d31a3daf8a1e1c2be11cfa62e3dc79ac883644c19f63b25853b0499a",
+      "original_mode": "0o100644",
+      "quarantined": false
+    },
+    {
+      "archive_path": "DPMCS_v1.0.0/docs/CANONICALIZATION_PROTOCOL_CN.md",
+      "output_path": "source/docs/CANONICALIZATION_PROTOCOL_CN.md",
+      "kind": "file",
+      "bytes": 595,
+      "sha256": "e12ec74168b16f042752567c67d323567ca468b85f29d14a047e0f2efceb0185",
+      "original_mode": "0o100644",
+      "quarantined": false
+    },
+    {
+      "archive_path": "DPMCS_v1.0.0/docs/REVIEW_PROTOCOL_EN.md",
+      "output_path": "source/docs/REVIEW_PROTOCOL_EN.md",
+      "kind": "file",
+      "bytes": 414,
+      "sha256": "a8e9522cf0dde6c8a36d07d4965e1f0eed4a93d92770bca11e3db9e20b757ec0",
+      "original_mode": "0o100644",
+      "quarantined": false
+    },
+    {
+      "archive_path": "DPMCS_v1.0.0/README_EN.md",
+      "output_path": "source/README_EN.md",
+      "kind": "file",
+      "bytes": 2293,
+      "sha256": "ee12e857690d655616b05ab0cf8aecd9fc18c0fa217c253f2a3bf681cbefeb76",
+      "original_mode": "0o100644",
+      "quarantined": false
+    }
+  ],
+  "evidence_boundary": "Safety of ZIP paths/budgets only. No code, install, build, tests, network, git operation, license reassignment, or certification was performed.",
+  "nested_archive_policy": "Each ZIP recursively inspected to bounded depth; all versions preserved; see root SOURCE_PROVENANCE.json."
+}

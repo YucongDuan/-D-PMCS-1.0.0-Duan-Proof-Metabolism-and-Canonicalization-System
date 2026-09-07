@@ -1,0 +1,11 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "D-PMCS public proof inventory",
+  "type": "object",
+  "required": ["snapshot_date", "scope", "records"],
+  "properties": {
+    "snapshot_date": {"type": "string"},
+    "scope": {"type": "string"},
+    "records": {"type": "array", "items": {"type": "object", "required": ["repo_id", "name", "url", "status_vector"]}}
+  }
+}

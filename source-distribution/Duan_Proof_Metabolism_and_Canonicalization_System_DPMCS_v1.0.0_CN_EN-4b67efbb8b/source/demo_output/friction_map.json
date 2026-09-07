@@ -1,0 +1,43 @@
+[
+  {
+    "code": "F-ZIP-MONOLITH",
+    "severity": "HIGH",
+    "title": "Monolithic archive blocks line-level digestion",
+    "detail": "The visible delivery is concentrated in an archive rather than an exploded, browsable tree. Reviewers cannot search, cite, diff, comment, or reuse components efficiently.",
+    "remedy": "Publish an exploded mirror with stable paths, manifests, tests, reports, certificates, and per-file hashes while retaining the release archive.",
+    "evidence": [
+      "root archive observed"
+    ]
+  },
+  {
+    "code": "F-FORMAL-CARRIER-UNOBSERVED",
+    "severity": "MEDIUM",
+    "title": "No independently replayable formal carrier observed",
+    "detail": "No Lean/Rocq/Isabelle/Agda-style artifact was observed in the scanned carrier. This is not a correctness judgment; it means that one optional verification carrier is absent or not exposed.",
+    "remedy": "Where feasible, add a scoped formalization of the bridge lemmas or a machine-checkable interface contract, without treating it as the sole semantic judge.",
+    "evidence": [
+      "formal-proof file count = 0"
+    ]
+  },
+  {
+    "code": "F-BOUNDARY-VISIBLE",
+    "severity": "POSITIVE",
+    "title": "Internal and external result layers are explicitly separated",
+    "detail": "The public description preserves a boundary between internal semantic/structural closure and external field certification.",
+    "remedy": "Retain this separation and promote it into a machine-readable open-bridge ledger.",
+    "evidence": [
+      "a classical external certification bridge that remains open.",
+      "Finite replay and software integrity do not by themselves establish an unconditional classical universal proof."
+    ]
+  },
+  {
+    "code": "F-VISUAL-ABSENT",
+    "severity": "MEDIUM",
+    "title": "No visual dependency map observed",
+    "detail": "Complex proof objects are harder to digest without diagrams that distinguish routine dependencies, the novelty kernel, and open interfaces.",
+    "remedy": "Add a one-page dependency map, friction map, and carrier correspondence diagram.",
+    "evidence": [
+      "image file count = 0"
+    ]
+  }
+]
