@@ -1,5 +1,11 @@
 from __future__ import annotations
 
+if __package__:
+    from ._ui_presentation import localize_html as _ui_localize_html
+else:
+    from _ui_presentation import localize_html as _ui_localize_html
+
+
 import csv
 import hashlib
 import html
@@ -21,7 +27,7 @@ STATUS_LABELS = {
 
 def write_json(path: Path, data: Any) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    path.write_text(_ui_localize_html(json.dumps(data, ensure_ascii=False, indent=2) + "\n"), encoding="utf-8")
 
 
 def write_packet(packet: ProofPacket, output_dir: Path) -> Path:
@@ -79,7 +85,7 @@ main{{max-width:1220px;margin:auto;padding:28px}}h2{{margin-top:44px;border-bott
 </main><footer>Generated at {html.escape(packet.generated_at)}. D-PMCS reports carrier, bridge, reconstruction, review and digestion states; it does not replace mathematical judgment.</footer>
 </body></html>"""
     output_path.parent.mkdir(parents=True, exist_ok=True)
-    output_path.write_text(doc, encoding="utf-8")
+    output_path.write_text(_ui_localize_html(doc), encoding="utf-8")
 
 
 def render_inventory_dashboard(records: List[Dict[str, Any]], output_path: Path) -> None:
@@ -95,7 +101,7 @@ def render_inventory_dashboard(records: List[Dict[str, Any]], output_path: Path)
 <style>body{{font:15px/1.5 Inter,system-ui,sans-serif;margin:0;background:#f3f6f9;color:#162334}}header{{padding:48px 6vw;background:linear-gradient(120deg,#11293e,#0b6f7a);color:white}}main{{padding:26px;max-width:1500px;margin:auto}}table{{width:100%;border-collapse:collapse;background:white}}th,td{{padding:10px;border:1px solid #dfe6ec;vertical-align:top}}th{{background:#e8f1f4;position:sticky;top:0}}code{{white-space:normal;font-size:12px}}a{{color:#086f7a}}</style></head>
 <body><header><h1>D-PMCS Public Proof Corpus Dashboard</h1><p>README/root-level audit. No mathematical correctness verdict.</p></header><main><table><thead><tr><th>Repository</th><th>Family</th><th>Risk</th><th>Flags</th><th>Non-aggregated status vector</th></tr></thead><tbody>{''.join(rows)}</tbody></table></main></body></html>"""
     output_path.parent.mkdir(parents=True, exist_ok=True)
-    output_path.write_text(doc, encoding="utf-8")
+    output_path.write_text(_ui_localize_html(doc), encoding="utf-8")
 
 
 def write_inventory_csv(records: List[Dict[str, Any]], output_path: Path) -> None:
@@ -118,4 +124,4 @@ def write_hash_ledger(root: Path, output_path: Path) -> None:
         if path.is_file() and path != output_path:
             digest = hashlib.sha256(path.read_bytes()).hexdigest()
             lines.append(f"{digest}  {path.relative_to(root).as_posix()}")
-    output_path.write_text("\n".join(lines) + "\n", encoding="utf-8")
+    output_path.write_text(_ui_localize_html("\n".join(lines) + "\n"), encoding="utf-8")

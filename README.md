@@ -1,8 +1,10 @@
 # D-PMCS 1.0.0: Duan Proof Metabolism and Canonicalization System
 
-**Status:** This is an independent research prototype built around publicly visible proof-related repositories associated with Yucong Duan. It does not imply endorsement by the repository owner, any prize body, or the mathematical community, and it is not a mathematical correctness certificate.
+Created by Yucong Duan (段玉聪).
 
-**Purpose:** transform a proof from a single file and terminal verdict into a traceable, reconstructible, multi-carrier object that can be reviewed, digested, taught, reused, and inherited.
+Status: This is an independent research prototype built around publicly visible proof-related repositories associated with Yucong Duan. It does not imply endorsement by the repository owner, any prize body, or the mathematical community, and it is not a mathematical correctness certificate.
+
+Purpose: transform a proof from a single file and terminal verdict into a traceable, reconstructible, multi-carrier object that can be reviewed, digested, taught, reused, and inherited.
 
 D-PMCS does not decide mathematical truth or falsity. Natural language, conventional formal systems, proof assistants, executable certificates, and diagrams are treated as carriers with different capabilities and losses; none is installed as the sole semantic sovereign.
 
@@ -50,7 +52,7 @@ The bundled public inventory is a repository-root and README-level observation d
 <!-- DIKWP-SOURCE-VISIBILITY-START -->
 ## Browse source / 浏览源码
 
-[Source index / 源码入口](SOURCE_INDEX.md) expands the retained archive distribution into browsable files, with archive hashes and per-project provenance. Runtime tests: **NOT_RUN**.
+[Source index / 源码入口](SOURCE_INDEX.md) expands the retained archive distribution into browsable files, with archive hashes and per-project provenance. Runtime tests: NOT_RUN.
 
 原始压缩包 保留；新增可浏览源码、哈希与来源记录。运行与测试尚未执行，详情见源码入口。
 <!-- DIKWP-SOURCE-VISIBILITY-END -->
@@ -65,3 +67,7 @@ Research navigation, not verified software dependencies. / 研究导航，不代
 - [Proof-Metabolism-Canonization-OS-PMCOS-](https://github.com/YucongDuan/Proof-Metabolism-Canonization-OS-PMCOS-)
 - [DIKWP-MATH86-NATIVE81-ZERO-PRELOAD-ATLAS-v3.0.0](https://github.com/YucongDuan/DIKWP-MATH86-NATIVE81-ZERO-PRELOAD-ATLAS-v3.0.0)
 - [Duan-Proof-Metabolism-Canonicalization-System-DPMCS-](https://github.com/YucongDuan/Duan-Proof-Metabolism-Canonicalization-System-DPMCS-)
+
+## Current interface presentation
+
+See [interface and authorship notes](INTERFACE_NOTES.md) for English coverage, report generation and validation scope.
